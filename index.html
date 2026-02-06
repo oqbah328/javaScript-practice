@@ -1,16 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+
 
 </head>
 
 <body>
+  <!-- function ka age  -->
+  <!-- <fieldset>
+    <input id="name" type="text"  placeholder="Name">
+    <input id="rollNumber" type="number" placeholder="RollNumber">
+    <input id="age" type="number" placeholder="Age">
+    <button onclick="ageMange()">submit</button>
+    </fieldset> -->
+
+  <!-- heading -->
+  <!-- <h1 id="heading">hello world!</h1>
+   <button onclick=" getheading()">get</button>
+   <button onclick=" setheading()">set</button> -->
 
 
+  <!-- on off pr car ka rukna in img ye do btn ma he  -->
+  <!-- <img id="imges" src="./image.car1.jpg" alt="">
+    <button onclick="oncar()">on</button>
+    <button onclick="offcar()">off</button>
+      -->
+
+  <!-- /// aik hi function ma on off aur aik hi btn ma                                                                          -->
+  <!-- <img id="carImg" src="./image.car1.jpg" alt="">
+      <button onclick="car()">on</button> -->
+
+  <!-- // paramerter per torggle ka use  -->
+  <!-- <img id="carImg" width="400" height="300"
+       src="./image.car1.jpg" alt=""
+        onmouseover="imghandle('over')"
+       onmouseout="imghandle('out')"> -->
+
+
+  <!-- <button id="btn" onmouseout="car()">on</button> -->
+<!-- 
+   <div class="containor">
+    <div class="calculator">
+      <form>
+        <input id="input" type="text">
+        <table border="1">
+          <div>
+            <tr class="child1">
+              <td onclick="clearAll()">AC</td>
+              <td onclick="onlyone()">DEL</td>
+              <td onclick=" tableNumber('%')">%</td>
+              <td class="color1" onclick=" tableNumber('/')">/</td>
+            </tr>
+          </div>
+
+          <div>
+            <tr class="child2">
+              <td onclick=" tableNumber(7)">7</td>
+              <td onclick=" tableNumber(8)">8</td>
+              <td onclick=" tableNumber(9)">9</td>
+              <td class="color2" onclick=" tableNumber('*')">*</td>
+            </tr>
+          </div>
+
+          <div>
+            <tr class="child3">
+              <td onclick=" tableNumber(4)">4</td>
+              <td onclick=" tableNumber(5)">5</td>
+              <td onclick=" tableNumber(6)">6</td>
+              <td class="color3" onclick=" tableNumber('-')">-</td>
+            </tr>
+          </div>
+
+          <div>
+            <tr class="child4">
+              <td onclick=" tableNumber(1)">1</td>
+              <td onclick=" tableNumber(2)">2</td>
+              <td onclick=" tableNumber(3)">3</td>
+              <td class="color4" onclick=" tableNumber('+')">+</td>
+            </tr>
+          </div>
+
+          <div>
+            <tr class="child5">
+              <td class="zero" colspan="2" onclick=" tableNumber(0)">0</td>
+              <td onclick=" tableNumber('.')">.</td>
+              <td class="color5" onclick=" calc()">=</td>
+
+            </tr>
+          </div>
+        </table>
+      </form>
+    </div>
+  </div>  -->
+  <!-- dubble click -->
+  <!-- <button  ondblclick="btnclick()">click</button> -->
+
+  <!-- ye ancker tag ma work ma reload nhi kare ga -->
+  <!-- <a  onclick="foo()" href="javascript:void(0)">click</a> -->
+
+  <!--  fosuc aur blur -->
+  <!-- <input id="input" type="text" placeholder="enter your name"  onfocus="inputFosuc()"
+      onblur="inputBlur()"> -->
+
+  <!-- ye this ka key word he ye aurgument ke pore element ko lekr jai ga -->
+  <!-- <input id="input" type="text" placeholder="enter your name"  onfocus="inputFosuc(this)"   onblur="inputBlur()"> -->
+
+
+  <input id="input" type="text" placeholder="enter your name"  onfocus="inputHandle(this ,'focus')"   onblur="inputHandle(this,'blur')">
+
+
+
+  <!-- <p>para1</p>
+  <p>para2</p>
+  <p>para3</p>
+
+  <div id="parents">
+    <p>child1</p>
+  <p>child3</p>
+  <p>child3</p>
+  </div>
+
+  <button onclick="parent()">click</button> -->
 
 </body>
 <script src="add.js"></script>
+
 </html>

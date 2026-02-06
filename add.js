@@ -210,7 +210,7 @@
 
 // var arr = ["mango","apple","graps"];
 // var abcd  = arr.pop()
-//  console.log("abcd",arr)
+//  console.log("abcd",arr) 
 // var arr = ["mango","apple","graps"];
 //  var abcd  = arr.push("orange",)
 //  console.log(arr[0])
@@ -235,10 +235,10 @@
 // var arr = ["mango","apple","banana","graps",];
 // var furits = arr.unshift("nashpati")
 // // console.log("furits",arr)
-// var arr = ["html","css","javascript","note.js","react"]
-// var subjet = arr.slice(2)
-// console.log("arr",arr)
-// console.log("subjet",subjet)
+  // var arr = ["html","css","javascript","note.js","react"]
+  // var subjet = arr.slice(2)
+  // console.log("arr",arr)
+  // console.log("subjet",subjet)
 
 
 
@@ -273,14 +273,14 @@
 
 //   // ye splice.add ye ///
 // var arr = ["horse","dog","camel","cow","goat","rabbit"];
-// s delete   add
-// var animals = arr.splice(2, 0,     "sheep")
+// // s delete   add
+// var animals = arr.splice(2, 0,"sheep")
 // console.log("arr",arr)
 // console.log("animals",animals)
 
 // splice delete
 // var arr = ["horse","dog","camel","cow","goat","rabbit"];
-//    s  delete
+//   //  s  delete
 // var animals = arr.splice(2, 3)
 // console.log("arr",arr)
 // console.log("animals",animals)
@@ -292,11 +292,11 @@
 
 //for loop
 // for (var a = 1; a<=20; a++){
-//   document.writeln("5 x"+ a + "=" + 5* a + "<br/>");
+//   document.writeln("5 x"+ a + "=" + 5 * a + "<br/>");
 // };
 
 // for(var b = 1; b<=10; b++){
-//   document.writeln("14 x"+ b + "="+ 14*b +"<br/>")
+//   document.writeln("14 x"+ b + "=" + 14*b +"<br/>")
 // }
 
 // user se table lena he
@@ -304,7 +304,7 @@
 // var tableNumber = +prompt("Enter Table Number")
 // var endNumber = +prompt("Enter Table End Number")
 // for (var i = 1; i<=endNumber; i++){
-//   document.writeln(tableNumber + "x" + i+ "="+ tableNumber*i+"<br/>")}
+//   document.writeln(tableNumber + "x" + i  + "=" + tableNumber*i+"<br/>")}
 
 
 
@@ -314,7 +314,7 @@
 // var arr =["Faheem","Nasir","Hammad","Hamza","Abdullah","Ali","Rizwan","Ahmed","Bilal","Usman","Ayaan","Saad","Zain","Huzaifa","Talha","Danish","Areeb","Sameer","Fahad","Ibrahim"]
 
 // for(var i = 0; i <arr.length; i++){
-//   document.writeln("Student   "+   i  + arr[i] + "<br/>")
+//   document.writeln("Student "+   (i+1) +  " : "  + arr[i] + "<br/>")
 // }
 
 
@@ -494,3 +494,530 @@
 // var fullname =  firstNAme[0].toUpperCase () + firstNAme.slice(1).toLowerCase();
 // console.log(fullname)
 
+
+  /// replace methods string
+// var  jaan = "oqbah imran"
+// console.log(jaan.replace("oqbah" ,"okasha"))
+
+  /// concate methods string
+// var friend = "this is my friend"
+// console.log (friend.concat ("this is my friend","hanzala","noman"));
+
+// var friend = "this is my friend"
+// console.log (friend.trim (    "this is my friend"   ));
+
+/// task function
+// var pass = [];
+// var fail = [];
+
+// function reactChecker(){
+
+// var marks = [20,30,40,50,60,70,80];
+// for(var i = 0; i<marks.length; i++){
+//   if(marks[i] >=40){
+//     document.writeln("Students marks  " + marks[i] +   "  Grade Pass " + "<br/>")
+//    pass.push (marks[i]);  
+//   }else{
+//     document.writeln("Students marks " +      marks[i] +  "  Grade Fail " + "<br/>")
+//      fail.push(marks[i]);
+//   }
+// }  
+//  document.writeln("Pass students " + pass.length +"<br/>");
+//  document.writeln("Fail students " + fail.length);
+
+// }
+
+// var pass = [];
+// var fail = [];
+// function reactChecker(){
+   
+//   var marks = [20,30,40,50,60,70,80]
+//   for(var i = 0; i<marks.length; i++){
+//     if(marks[i] >=40){
+//       document.writeln("Stundents marks "+  marks[i] +   " Grade  Pass " + "<br/>")
+//       pass.push (marks[i])
+//     }else{
+//       document.writeln(" Student marks " +  marks [i]  +  "  Grade  fail " + "<br/>")
+//       fail.push (marks[i])
+//     }
+//   }
+//   document.writeln("pass  students" + pass.length + "<br/>")
+//   document.writeln("fail  students" + fail.length + "<br/>")
+// } 
+
+
+/// task 
+
+// function result(){
+//   return (50 * 100)
+// }
+// function show (name , Roll){
+//   var total = result()
+//   document.writeln("<h1>OUTPUT</h1>"  + "<p>Name  " + name + "</p>" + "<p>Roll " + Roll + "</p>" +"<h3>SUM IS  " + " :" + total + "</h3>")
+ 
+  
+// }
+// show("OQBAH IMRAN", 486071)
+
+
+
+/// tofixed
+// var num1 = 566559.0000
+// console.log(typeof num1.toFixed(0));
+// console.log(num1.toFixed(0));
+
+
+/// date
+// var now =   new Date()
+// console.log( now.toDateString());
+
+// var now =   new Date()
+// console.log( now.toTimeString());
+
+
+// var now =   new Date()
+// console.log( now.toLocaleString());
+
+ 
+
+ // password parctice
+  
+// function showpassword(){
+//   var pass = document.getElementById ("password")
+  
+//   console.log(pass.type)
+//   pass.type = "text"
+// }
+
+// function hidepassword(){
+//   var pass = document.getElementById ("password")
+  
+//   console.log(pass.type)
+//   pass.type = "password"
+// }
+
+// function showpassword(){
+//   var pass = document.getElementById ("password")
+//   console.log(pass.type)
+//   pass.type ="text"
+// }
+// function hidepassword(){
+//   var pass2 = document.getElementById ("password")
+//   pass2.type = "password"
+//  }
+
+// function passManage(){
+//   var passmang = document.getElementById ("password")
+//   var btn = document.getElementById ("btn")
+//   if (passmang.type == "password"){
+//     passmang.type = "text"
+//     btn.innerHTML = "hidepassword"
+//   }else{
+   
+//     passmang.type  ="password"
+//     btn.innerHTML ="showpassword"
+
+  
+//   }
+// }
+
+// function passManage() {
+//   var password = document.getElementById("password");
+//   var btn = document.getElementById("btn");
+//   //   console.log(btn.innerHTML)
+//   //   btn.innerHTML = "hide password"
+//   console.log(password.type);
+//   if (password.type == "password") {
+//     password.type = "text";
+//     btn.innerHTML = "hide password";
+//   } else {
+//     password.type = "password";
+//     btn.innerHTML = "show password";
+//   }
+// }
+
+
+// function passMange(){
+//  var password = document.getElementById ("password")
+//  var btn = document.getElementById ("btn")
+//  if(password.type == "password"){
+//   password.type = "text"
+//   btn.innerHTML = "hide password"
+//  }else{
+//   password.type = "password"
+//   btn.innerHTML = "show password"
+//  }
+// }
+
+
+// function passManage(){
+//   var password = document.getElementById ("password")
+//   var btn = document.getElementById ("btn")
+//   if(password.type == "password"){
+//     password.type  = "text"
+//     btn.innerHTML = "hide password"
+//   }else{
+//     password.type = "password"
+//     btn.innerHTML = "show password"
+//   }
+// }
+
+
+// first way in own feildset
+
+// function ageMange(){
+//   var name = document.getElementById ("name")
+//   var rollNumber = document.getElementById ("rollNumber")
+//    var age = document.getElementById ("age")
+//    var agedays =  age.value* 365
+//    var agemonth =  age.value* 12
+//    var ageyears =  age.value* 1
+
+//   if(age.type != "number" ){
+//     alert("invaild age")
+//   }else{
+//     alert("vaild age")
+//   }
+//     console.log( "Name :" + name.value )  
+//    console.log( " Rollnumber " + rollNumber.value)  
+//    console.log( "your are " + age.value + " year old") 
+//    console.log("that is equal to:")
+//    console.log( "that is your age" + agedays +"days"  )
+//     console.log("that is your age"+ agemonth +"month")
+//     console.log(   "that is your age" + ageyears + "years")
+  
+// }
+
+//second way in chat gbt 1
+
+// function ageMange() {
+
+//   var name = document.getElementById("name")
+//   var rollNumber = document.getElementById("rollNumber")
+//   var age = document.getElementById("age")
+
+//   if (age.value === "" || isNaN(age.value)) {
+//     alert("invalid age")
+//     return
+//   }
+ 
+//   console.log("Name:", name.value)
+//   console.log("Roll Number:", rollNumber.value)
+//   console.log("Your age is:", years, "years")
+//   console.log("That is equal to:")
+//   console.log("Months:", months)
+//   console.log("Days:", days)
+// }
+
+
+
+  // heading 
+
+// function getheading(){
+//   var heading = document.getElementById ("heading")
+//   console.log(heading.innerHTML)
+// }
+// function setheading(){
+//   var heading2 = document.getElementById ("heading")
+//   console.log(heading2)
+//   heading.innerHTML = "hell class"
+// }
+
+
+ // on off pr car ka rukna in img ye du  btn ma he 
+// function oncar(){
+// var imgcar1 = document.getElementById ("imges")
+// console.log(imgcar1)
+// imgcar1.src = "image.car1.jpg"
+// }
+// function offcar(){
+// var imgcar1 = document.getElementById ("imges")
+// console.log(imgcar1)
+// imgcar1.src = "image.png"
+// }
+
+/// aik hi function ma on off aur aik hi btn ma
+// function car(){
+ 
+//   var carImg = document.getElementById ("carImg")
+
+//   if(carImg.src.indexOf("car1") !== -1){
+//     carImg.src ="image.png"
+//   }else{
+//      carImg.src ="image.car1.jpg"
+//   }
+// }
+// function car(){
+//   var carimg = document.getElementById ("carImg")
+//   var btn =  document.getElementById ("btn")
+  //   if(carimg.src.indexOf("car1")!== -1){
+  //    carimg.src = "image.png"
+  //   btn.innerHTML = "off" 
+  //   }else{
+  //    btn.innerHTML = "on"
+  //    carimg.src = "image.car1.jpg"
+    
+//   //  } 
+//   if(btn.innerHTML == "on"){
+//     carimg.src = "image.car1.jpg"
+//     btn.innerHTML = "off"
+//   }else{
+//     carimg.src = "image.png" 
+// btn.innerHTML = "on" }
+// if(btn.innerHTML == "on"){
+//   carimg.src ="image.car1.jpg"
+//   btn.innerHTML= "off"
+// }else{
+//     carimg.src ="image.png"
+//   btn.innerHTML= "on"
+// }
+// }
+ // ye car ki width aur height kelya he aur aik click pr width aur height change aur phr wo hi 
+// function imgover(){
+//   console.log(imgover);
+//   var carImg = document.getElementById ("carImg")
+//   carImg.width = "800"
+//   carImg.height = "900"
+// }
+// function imgout(){
+//   console.log(imgover);
+//   var carImg = document.getElementById ("carImg")
+//   carImg.width = "400"
+//   carImg.height = "300"
+// }
+ 
+
+
+ // paramerter per torggle ka use 
+// function imghandle(flag){
+//   console.log( "imghandle", flag)
+//   var imgcar = document.getElementById ("carImg")
+//   if(flag == "over"){
+//       carImg.width = 800
+//   carImg.height = 900
+//   imgcar.src = "image.car1.jpg"
+
+//   }else{
+//       carImg.width = 400
+//       carImg.height = 300
+//       imgcar.src = "image.png"
+//   }
+// }
+
+// function tableNumber(value){
+//   var input = document.getElementById ("input")
+//   input.value += value
+// } 
+// function calc(){
+// var input = document.getElementById ("input")
+ 
+// var ans = eval(input.value)
+// input.value = ans
+   
+// }
+
+// function tableNumber(value){
+//   var input = document.getElementById ("input")
+//   input.value += value
+// }
+// function calc(){
+//   var ans = eval(input.value)
+//   input.value = ans
+
+// }
+
+// function clearA    ll(){
+//   var ac = document.getElementById  ("input")
+//    ac.value = ""
+// }
+
+// function onlyone(){
+//   var del = document.getElementById  ("input")
+//   del.value = del.value.slice(0,-1)
+
+// }
+
+// function tableNumber(value){
+//   var input = document.getElementById ("input")
+//    input.value +=value
+// }
+// function  calc(){
+//     var input = document.getElementById ("input") 
+//    var ans = eval (input.value)
+//    input.value = ans  
+// }
+// function clearAll(){
+//   var ac = document.getElementById ("input")
+//   ac.value = ""
+// }
+// function onlyone(){
+//   var del = document.getElementById ("input")
+//   del.value = del.value.slice(0,-1)
+//  }
+
+
+
+
+
+
+// function tableNumber(value){
+//   var input = document.getElementById ("input")
+//  // ye bhi aik tariqa he //
+//   //input.value =  input.value + value 
+//   input.value += value
+
+// }
+// function calc(){
+//   var input = document.getElementById ("input")
+//   var ans =  eval(input.value)
+//   input.value = ans
+// }
+// function clearAll(){
+//   var ac = document.getElementById ("input")
+//   ac.value = ""
+// }
+
+// function onlyone(){
+// var del = document.getElementById ("input")
+// del.value = del.value.slice(0,-1)
+// }
+
+//   var input = document.getElementById ("input")
+// function tableNumber(value){
+// input.value += value
+
+// // }
+// // function calc(){
+// //   var ans = eval (input.value)
+// //   input.value= ans
+// // }
+
+// // function clearAll(){
+// //   var ac = document.getElementById ("input")
+// //   ac.value = ""
+
+// // }
+// // function onlyone(){
+// //   var del = document.getElementById ("input")
+// //   del.value = del.value.slice(0,-1)
+// // }
+
+  // fosuc aur blur 
+// function inputFosuc(){
+// var input = document.getElementById ("input") 
+//   console.log("typing",)
+// }
+
+// function inputBlur(){
+//   var blur = document.getElementById ("input")
+//   console.log("online")
+//}
+
+
+   // ye this ka key word he ye aurgument ke pore element ko lekr jai ga 
+// function inputFosuc(elem){
+// var input = document.getElementById ("input") 
+//   console.log("typing",elem)
+// }
+
+// function inputBlur(){
+//   var blur = document.getElementById ("input")
+//   console.log("online")
+//}
+
+ // ye agar focus ma click karo tu text agar blur pr hu tu password
+// function inputFosuc(elem){
+// elem.type = "text"
+//   console.log("typing",elem)
+// }
+
+// function inputBlur(elem){
+// elem.type = "password"
+//   console.log("online",elem)
+// }
+
+
+
+// ab aik function karskhana he with color aur 
+
+// function inputHandle(elem,flag){
+//   if(
+//     flag ==  "fosuc"  ){
+//      elem.type = "text"
+//      elem.style.color = "red"
+//      elem.style .backgroundColor = "green"
+
+//     }else{
+   
+//        elem.type = "password"
+//        elem.style.color = "black"
+//        elem.style .backgroundColor = "white"
+//     }
+
+// }
+
+// requrment agar user na du charcter dya tu ret kro  
+
+function inputHandle(elem,flag){
+ if(flag =="focus"){
+  elem.style.border = "1px solid blue";
+ }else{
+  var inputValue = elem.value
+  console.log(inputValue.length);
+
+  if(inputValue.length>=3 ){
+    elem.style.border = "1px solid green"
+  }else{
+    elem.style.border = "1px solid red"
+  }
+ }
+}
+  
+
+// function inputHandle(elem,flag){
+//   if(flag == "focus"){
+//     elem.style.border = "1px solid blue";
+
+//   }else{
+//     var inputValue = elem.value
+//     if(inputValue.length >=3){
+//       elem.style. border = "1px solid green"
+//     }else{
+//       elem.style . border = "1px solid red"
+//     }
+//   }
+// }
+
+
+
+//  function inputHandle(elem , flag){
+//   if(flag == "focus"){
+//     elem.style.border = "1px solid blue"
+//   }else{
+//     var inputValue = elem.value
+//     if(inputValue.length>=3){
+//       elem.style.border = "1px solid green"
+//     }else{
+//       elem.style.border = "1px solid red"
+//     }
+//   }
+
+// }
+
+//// agar ziyada elements hu tu ye use caue he elements huta he 
+  //  function paras(){
+  //  var paras =   document.getElementsByTagName ("p")
+  //   console.log(paras[1].innerHTML)
+  //   console.log(paras[1].style.color = "red")
+  //   for(var i = 0; i < paras.length; i++){
+  //   console.log(paras[i].innerHTML)
+  //   }
+    
+  //  }
+ 
+/// agar sab paragraphs nhi chiye sirf div ke  chlild chlhe tu phr is ka use he 
+
+  // function parent(){
+  //   var paras = parents.getElementsByTagName ("p")
+  //   console.log(paras)
+  // }
